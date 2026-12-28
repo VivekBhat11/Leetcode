@@ -29,11 +29,7 @@ Use code with caution.
 
 🔗 Connect
 
-• LeetCode Profile: Your Username
+• LeetCode Profile: https://leetcode.com/u/vivekbhat2628/
 
-### How to Add It
-1. Open the main **Code** page of your GitHub repository.
-2. Click **Add file > Create new file** (or click the **pencil icon** on your existing `README.md` to edit it).
-3. Name the file `README.md`, paste the template above, replace `YOUR_USERNAME` with your LeetCode handle, and click **Commit changes**.
 
 
