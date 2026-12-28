@@ -8,7 +8,7 @@ A personal collection of my accepted [LeetCode](https://leetcode.com) solutions,
 
 Each solved problem is stored in its own dedicated folder in the root directory, named by its LeetCode problem number and title:
 
-
+```
 ├── 0001-two-sum/
 │   ├── README.md        # Problem description, examples, and constraints
 │   └── 0001-two-sum.*   # Accepted solution code
@@ -16,6 +16,7 @@ Each solved problem is stored in its own dedicated folder in the root directory,
 │   └── ...
 └── README.md
 Use code with caution.
+```
 
 ⚙️ How It Works
 
